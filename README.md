@@ -1,59 +1,46 @@
-# Hi, I'm Roshan
+# Roshan Venugopal
 
-**OG Vibecoder** | **AI Builder** | **Passionate About Healthcare**
+I build AI products with a bias toward fast iteration, clear UX, and practical real-world use. Most of my current work falls into three lanes: local-first consumer apps, healthcare and compliance tooling, and agent infrastructure.
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![SvelteKit](https://img.shields.io/badge/-SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white)
-![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Claude](https://img.shields.io/badge/-Claude-000000?style=flat-square&logo=anthropic&logoColor=white)
-![OpenAI](https://img.shields.io/badge/-OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+## Focus areas
 
-> Building at the intersection of AI and healthcare — shipping multi-agent systems, voice bots, and data tools at vibe-coding speed.
+### Consumer products
 
-## Current Projects
+- [LetsGoDutch](https://github.com/roshanis/letsgodutch): privacy-first expense sharing with on-device OCR and offline-friendly sync
+- [BandhuBol](https://github.com/roshanis/bandhubol): multilingual AI companion in English, Hindi, and Hinglish
+- [Feymantec](https://github.com/roshanis/feymantec): learning product web surface for waitlist, onboarding, and shareable cards
+- [FirePath Calculator](https://github.com/roshanis/firepath-calculator): financial independence planning calculator
 
-### Healthcare AI
+### Healthcare and compliance
 
-- 🏥 **[Medical Advisors](https://github.com/roshanis/medadvisors)** - Multi-agent AI that coordinates medical specialists to analyze a case and synthesize a consensus plan
-- 🩺 **[Med Consensus](https://github.com/roshanis/med-consensus)** - Multispecialty hospital AI consensus tool built on the Zou Group Virtual Lab framework
-- 📰 **[Healthcare Newsletter](https://github.com/roshanis/healthcare-newsletter)** - Automated weekly newsletter system for healthcare payer news, powered by GPT-4
-- 🔍 **[Keywatch](https://github.com/roshanis/rule-watcher)** - HackerNews-style app for monitoring CMS policy and rulemaking changes
+- [Rule Watcher](https://github.com/roshanis/rule-watcher): CMS and healthcare policy monitoring for compliance teams
+- [Healthcare Newsletter](https://github.com/roshanis/healthcare-newsletter): automated weekly healthcare intelligence pipeline
+- [Med Consensus](https://github.com/roshanis/med-consensus): multispecialty hospital consensus tooling
+- [Medical Advisors](https://github.com/roshanis/medadvisors): multi-agent case analysis for clinical discussion
 
-### AI Agents & Voice
+### Agent infrastructure
 
-- 🗣️ **[Voice Claws](https://github.com/roshanis/voice_claws)** - Voice-powered AI agent
-- 🦞 **[OpenClaw Telegram Call Addon](https://github.com/roshanis/openclaw-telegram-call-addon)** - OpenClaw plugin that adds a `/call` Telegram command with Pipecat-compatible voice backend
-- 🛒 **[ShopAgent](https://github.com/roshanis/shopagent)** - AI product evaluation platform with 4 specialized agents analyzing cost, trust, sustainability, and safety
-- 🌸 **[BandhuBol](https://github.com/roshanis/bandhubol)** - AI emotional companion — chat in English, Hindi, or Hinglish with empathetic AI avatars
+- [OpenClaw](https://github.com/roshanis/openclaw): personal AI assistant stack across devices and channels
+- [Voice Claws](https://github.com/roshanis/voice_claws): voice interaction layer for agent workflows
+- [OpenClaw Telegram Call Addon](https://github.com/roshanis/openclaw-telegram-call-addon): Telegram calling extension for OpenClaw
+- [ShopAgent](https://github.com/roshanis/shopagent): multi-agent product evaluation workflow
 
-### Apps & Data
+## How I work
 
-- 🧑‍🏫 **[Feymantec](https://github.com/roshanis/feymantec)** - Landing page + waitlist for a Feynman-method learning app
-- 💸 **[LetsGoDutch](https://github.com/roshanis/letsgodutch)** - Privacy-first, P2P expense sharing with on-device OCR and CRDT sync
-- 📊 **[RBI Statistics](https://github.com/roshanis/rbi2024-2025)** - Interactive dashboard of Reserve Bank of India state-level economic data
-- 🔥 **[FirePath Calculator](https://github.com/roshanis/firepath-calculator)** - Financial independence / early retirement planning tool
+- Build quickly, then tighten the product story
+- Prefer demos and working flows over speculative architecture
+- Use AI where it improves leverage, not where it adds noise
 
-## GitHub Activity
+## Tech I use often
 
-![GitHub Contribution Graph](https://ghchart.rshah.org/roshanis)
+Python, TypeScript, SvelteKit, Next.js, Streamlit, OpenAI APIs, Supabase, Postgres, WebRTC, and local-first browser storage patterns.
 
-## What I'm Doing
+## Links
 
-- **Vibe-coding healthcare AI** — multi-agent systems that help clinicians think through complex cases
-- **Shipping fast** — full apps in days, not months
-- **Exploring voice agents** — building conversational AI that actually does things
+- [GitHub](https://github.com/roshanis)
+- [LinkedIn](https://www.linkedin.com/in/roshanvenugopal)
+- [Website](https://roshanis.github.io)
 
-## Connect
+## Current note
 
-[![LinkedIn](https://img.shields.io/badge/-Roshan_Venugopal-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/roshanvenugopal)
-[![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/roshanis)
-[![Website](https://img.shields.io/badge/-roshanis.github.io-FF5722?style=flat-square&logo=github-pages&logoColor=white)](https://roshanis.github.io)
-
----
-
-### Philosophy
-
-> "Ship beats perfect." I build AI tools for healthcare because the best way to predict the future is to vibe-code it into existence.
+The public profile is curated toward the repos that are still worth showing. Older spikes and forks stay in the history, but the projects above are the ones that best represent the work now.
